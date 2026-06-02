@@ -1,0 +1,12 @@
+/* Optional custom styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.Select-control {
+    background-color: #2d2d2d !important;
+}
+
+.Select-value-label {
+    color: white !important;
+}
