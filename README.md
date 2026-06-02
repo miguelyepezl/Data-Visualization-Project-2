@@ -34,7 +34,7 @@ This interactive Dash application provides comprehensive analysis of NBA player 
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/miguelyepezl/NBA-Interactive-Exploration.git 
+git clone https://github.com/miguelyepezl/Data-Visualization-Project-2.git 
 cd nba-dashboard
 pip install -r requirements.txt
 python app.py
